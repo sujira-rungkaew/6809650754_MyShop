@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My shop</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+    <header>
+        <h1><b>🥓Porky Delight🥓</b></h1>
+    </header>
+
+    <div class="content">
+        <h2><b>The Best Crispy Pork in Town!</b></h2>
+        <p><b>The origin of our fried pork shop comes from the belief that “delicious food doesn’t have to be expensive.”
+We carefully select high-quality pork, marinate it with fresh spices, and fry it in oil that is regularly changed, ensuring every piece is crispy on the outside, tender on the inside, and never greasy.
+Our customers can always trust that each serving is made with genuine care and passion.</b></p>
+        <div class="gallery">
+            <img src="porky.jpg" alt="Fried Pork with Rice">
+            <img src="porky02.jpg" alt="Fried Pork with Rice">
+        </div>
+
+        
+        <h2><b>🔥SPECIAL DEALS🔥</b></h2>
+        <ul>
+            <li>Fried pork with rice size L + Soft Drink = 70฿</li>
+            <li>Fried pork with rice size L set for 2 = 100฿</li>
+            <li>Family Pack = 120฿</li>
+        </ul>
+        <h2><b>MENU</b></h2>
+        <table>
+            <tr>
+                <th style="color: aliceblue;">Menu</th>
+                <th style="color: aliceblue;">Price</th>
+            </tr>
+            <tr>
+                <td>Fried pork with rice <b>size S</b></td>
+                <td style="text-align: center;">40 bath</td>
+            </tr>
+            <tr>
+                <td>Fried pork with rice <b>size M</b></td>
+                <td style="text-align: center;">50 bath</td>
+            </tr>
+            <tr>
+                <td>Fried pork with rice <b>size L</b></td>
+                <td style="text-align: center;">60 bath</td>
+            </tr>
+        </table>
+
+            <h2><b>BUY NOW</b></h2>
+
+        <label for="productOption"><b>Choice:</b></label>
+        <select id="productOption">
+            <option value="size S">size S</option>
+            <option value="size M">size M</option>
+            <option value="size L">size L</option>
+        </select>
+
+        <button onclick="buyProduct()">Buy</button>
+    <script>
+        function buyProduct() {
+        const choice = document.getElementById("productOption").value;
+        document.getElementById("message").textContent = `🛒 You chose ${choice}! Thank you for your order!`;
+    }
+    </script>
+
+
+    <div id="message" style="margin-top: 20px;"></div>
+        <h2><b>INTRODUCTION</b></h2>
+        <video controls
+        style="display: block; margin: auto; max-width: 600px; height: auto;">
+            <source src="porky dilight.mp4" type="video/mp4">
+        </video>
+    
+    
+    <p id="currentTime" style="text-align: center;"></p>
+    <script>
+    function showTime() {
+       let now = new Date();
+       let time = now.toLocaleString("en-en", { 
+        dateStyle: "full", 
+        timeStyle: "medium" 
+      });
+      document.getElementById("currentTime").textContent = time;
+    }
+
+    showTime();
+
+    setInterval(showTime, 1000);
+    </script>
+
+    <h2><b>Maps</b></h2>
+        <p><i>Address: Talad Jambo</i></p>
+        <a href="https://maps.app.goo.gl/yAzSib69D52NfeHe8" target="_blank">
+        <button>Google Maps</button>
+        </a>
+    <br></br>
+    <form>
+        <label><b>RATE:</b></label><br>
+               <input type="radio" name="rating" value="1"> ⭐
+               <input type="radio" name="rating" value="2"> ⭐⭐
+               <input type="radio" name="rating" value="3"> ⭐⭐⭐
+               <br><input type="radio" name="rating" value="4"> ⭐⭐⭐⭐
+               <input type="radio" name="rating" value="5"> ⭐⭐⭐⭐⭐</br>
+    <br></br>
+
+         <label for="review">💭<b>REVIEW:</b></label><br>
+         <textarea id="review" name="review" rows="4" cols="40" placeholder="Write a review for you"></textarea>
+         <br>
+   <button type="submit">sent</button>
+    </form>
+    </div>
+    <!-- Contact Tab -->
+<div class="contact-tab">
+  <input type="checkbox" id="toggleContact">
+  <label for="toggleContact" class="contact-label">📞 Contact Us</label>
+  <div class="contact-content">
+    <p><b>Address:</b> Talad Jambo</p>
+    <p><b>Phone:</b> 0968044161 </p>
+    <p><b>Email:</b> sujiralax@gmail.com.com </p>
+  </div>
+</div>
+</body>
+</html>
