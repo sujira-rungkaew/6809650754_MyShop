@@ -169,3 +169,45 @@ button:hover {
 #toggleContact:checked ~ .contact-content {
   display: block;
 }
+
+nav {
+  margin-top: 10px;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 20px;
+  padding: 8px 0;
+  color: #ffe6e6;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 3px;
+  background: #ffffff;
+  transition: width 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
